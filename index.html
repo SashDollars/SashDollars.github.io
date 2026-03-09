@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rare Reserve — Ultra Luxury Fashion · South Africa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --stone-50:   #faf9f7;
+  --stone-100:  #f5f2ed;
+  --stone-200:  #ede8e0;
+  --stone-300:  #ddd4c6;
+  --stone-400:  #c9b99f;
+  --stone-500:  #b09a7e;
+  --stone-600:  #8c7558;
+  --stone-700:  #6b5840;
+  --stone-800:  #4a3d2d;
+  --stone-900:  #2e2519;
+  --stone-950:  #1a1510;
+  --gold:       #c8a96e;
+  --gold-light: #e2c98a;
+  --gold-dark:  #a0843e;
+  --cream:      #f9f6f0;
+  --white:      #ffffff;
+  --black:      #0d0b08;
+  --r: 0px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--stone-900); overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; outline: none; }
+img { display: block; max-width: 100%; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(–stone-100); }
+::-webkit-scrollbar-thumb { background: var(–stone-400); border-radius: 3px; }
+
+/* ─── ANNOUNCE ─── */
+.announce { background: var(–stone-900); color: var(–gold-light); text-align: center; padding: 11px 20px; font-size: 11.5px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 400; }
+.announce span { color: var(–stone-500); margin: 0 16px; }
+
+/* ─── TOPBAR ─── */
+.topbar { background: var(–stone-800); color: var(–stone-400); display: flex; justify-content: space-between; align-items: center; padding: 8px 80px; font-size: 11px; letter-spacing: 1px; }
+.topbar a { color: var(–stone-400); transition: color .2s; }
+.topbar a:hover { color: var(–gold-light); }
+.topbar-right { display: flex; gap: 22px; }
+
+/* ─── NAVBAR ─── */
+.navbar { position: sticky; top: 0; z-index: 300; background: rgba(250,249,247,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(–stone-200); }
+.navbar-inner { max-width: 1440px; margin: 0 auto; display: flex; align-items: center; padding: 0 80px; height: 80px; gap: 40px; }
+.nav-logo-wrap { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }
+.nav-logo { font-family: ‘Cormorant Garamond’, serif; font-size: 26px; font-weight: 600; letter-spacing: 6px; text-transform: uppercase; color: var(–stone-900); line-height: 1; }
+.nav-logo-sub { font-size: 8px; letter-spacing: 4px; text-transform: uppercase; color: var(–gold); margin-top: 3px; font-weight: 500; }
+.nav-links { display: flex; gap: 0; list-style: none; margin-left: auto; }
+.nav-links a { font-size: 11px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(–stone-600); padding: 10px 16px; position: relative; transition: color .25s; }
+.nav-links a::after { content: ‘’; position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%) scaleX(0); width: calc(100% - 32px); height: 1px; background: var(–gold); transition: transform .3s; }
+.nav-links a:hover, .nav-links a.active { color: var(–stone-900); }
+.nav-links a:hover::after, .nav-links a.active::after { transform: translateX(-50%) scaleX(1); }
+.nav-actions { display: flex; gap: 6px; margin-left: 32px; }
+.nav-icon { width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: none; color: var(–stone-700); font-size: 16px; transition: all .2s; position: relative; cursor: pointer; }
+.nav-icon:hover { background: var(–stone-100); color: var(–stone-900); }
+.nav-badge { position: absolute; top: 3px; right: 3px; background: var(–gold); color: var(–stone-950); font-size: 9px; font-weight: 700; width: 16px; height: 16px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.search-bar { flex: 1; max-width: 380px; position: relative; }
+.search-bar input { width: 100%; background: var(–stone-100); border: 1px solid var(–stone-200); padding: 10px 18px 10px 38px; font-family: ‘Jost’, sans-serif; font-size: 12px; letter-spacing: 1px; color: var(–stone-800); outline: none; transition: border-color .25s, background .25s; }
+.search-bar input:focus { border-color: var(–gold); background: #fff; }
+.search-bar input::placeholder { color: var(–stone-400); }
+.search-icon { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(–stone-400); font-size: 13px; }
+
+/* ─── CAT NAV ─── */
+.cat-nav { background: var(–stone-50); border-bottom: 1px solid var(–stone-200); }
+.cat-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
+.cat-inner::-webkit-scrollbar { display: none; }
+.cat-btn { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 500; color: var(–stone-500); padding: 14px 20px; border-bottom: 1.5px solid transparent; white-space: nowrap; background: none; transition: color .2s, border-color .2s; }
+.cat-btn:hover { color: var(–stone-800); }
+.cat-btn.active { color: var(–stone-900); border-bottom-color: var(–gold); }
+
+/* ─── HERO ─── */
+.hero { position: relative; min-height: 92vh; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
+.hero-left { background: var(–stone-900); display: flex; flex-direction: column; justify-content: center; padding: 100px 80px; position: relative; overflow: hidden; }
+.hero-left::before { content: ‘’; position: absolute; inset: 0; background: url(‘https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=80’) center/cover no-repeat; opacity: 0.18; }
+.hero-texture { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, rgba(200,169,110,0.03) 0px, rgba(200,169,110,0.03) 1px, transparent 1px, transparent 12px); }
+.hero-content { position: relative; z-index: 2; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(–gold); font-size: 10px; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 28px; }
+.hero-eyebrow::before, .hero-eyebrow::after { content: ‘’; display: inline-block; width: 28px; height: 1px; background: var(–gold); opacity: 0.6; }
+.hero-title { font-family: ‘Cormorant Garamond’, serif; font-size: clamp(52px, 5.5vw, 84px); font-weight: 300; color: #fff; line-height: 1.05; letter-spacing: -1px; margin-bottom: 24px; }
+.hero-title em { font-style: italic; color: var(–gold-light); }
+.hero-desc { font-size: 14px; font-weight: 300; color: var(–stone-400); line-height: 1.9; letter-spacing: 0.5px; margin-bottom: 48px; max-width: 380px; }
+.hero-btns { display: flex; gap: 16px; }
+.btn-primary { background: var(–gold); color: var(–stone-950); padding: 16px 38px; font-size: 10px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; transition: background .25s, transform .2s; display: inline-flex; align-items: center; gap: 10px; }
+.btn-primary:hover { background: var(–gold-light); transform: translateY(-1px); }
+.btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 16px 38px; font-size: 10px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; transition: border-color .25s, background .25s; }
+.btn-outline:hover { border-color: var(–gold); background: rgba(200,169,110,0.07); }
+.hero-right { position: relative; overflow: hidden; }
+.hero-right img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 8s ease; }
+.hero:hover .hero-right img { transform: scale(1.04); }
+.hero-right-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(30,20,10,0.25) 0%, transparent 50%); }
+.hero-tag { position: absolute; bottom: 48px; right: 48px; background: rgba(250,249,247,0.95); padding: 20px 24px; backdrop-filter: blur(10px); }
+.ht-label { font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(–stone-500); margin-bottom: 5px; }
+.ht-name { font-family: ‘Cormorant Garamond’, serif; font-size: 18px; font-weight: 600; color: var(–stone-900); }
+.ht-price { font-size: 12px; color: var(–gold-dark); margin-top: 3px; font-weight: 500; }
+
+/* ─── SECTION ─── */
+.section { max-width: 1440px; margin: 0 auto; padding: 80px 80px; }
+.section-sm { max-width: 1440px; margin: 0 auto; padding: 0 80px 80px; }
+.sec-head { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 48px; }
+.sec-eyebrow { font-size: 9px; letter-spacing: 3.5px; text-transform: uppercase; color: var(–gold); margin-bottom: 10px; font-weight: 500; }
+.sec-title { font-family: ‘Cormorant Garamond’, serif; font-size: clamp(28px, 3vw, 46px); font-weight: 400; color: var(–stone-900); letter-spacing: -0.5px; }
+.sec-title em { font-style: italic; }
+.view-all { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(–stone-600); display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(–stone-300); padding-bottom: 2px; transition: color .2s, border-color .2s; white-space: nowrap; }
+.view-all:hover { color: var(–gold-dark); border-color: var(–gold); }
+
+/* ─── PRODUCT GRID ─── */
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+
+/* ─── PRODUCT CARD ─── */
+.pc { background: var(–stone-50); position: relative; overflow: hidden; transition: box-shadow .4s; cursor: pointer; }
+.pc:hover { box-shadow: 0 20px 60px rgba(30,20,10,0.13); z-index: 2; }
+.pc-img-wrap { position: relative; overflow: hidden; aspect-ratio: 3/4; background: var(–stone-100); }
+.pc-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.25,.46,.45,.94); }
+.pc:hover .pc-img-wrap img { transform: scale(1.06); }
+.pc-badge { position: absolute; top: 16px; left: 16px; font-size: 8.5px; letter-spacing: 1.5px; text-transform: uppercase; padding: 5px 12px; font-weight: 600; z-index: 2; }
+.b-new { background: var(–stone-900); color: var(–gold-light); }
+.b-hot { background: var(–gold); color: var(–stone-950); }
+.b-sale { background: #8b6f47; color: #fff; }
+.b-ex { background: var(–cream); color: var(–stone-700); border: 1px solid var(–stone-300); }
+.pc-wish { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; background: rgba(250,249,247,0.9); display: flex; align-items: center; justify-content: center; font-size: 13px; transition: all .2s; z-index: 2; cursor: pointer; }
+.pc-wish:hover { background: #fff; color: #b94040; }
+.pc-actions { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(30,20,10,0.85); display: flex; align-items: center; justify-content: center; padding: 14px; transform: translateY(100%); transition: transform .35s cubic-bezier(.25,.46,.45,.94); }
+.pc:hover .pc-actions { transform: translateY(0); }
+.btn-atc { background: var(–gold); color: var(–stone-950); font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; padding: 12px 28px; width: 100%; text-align: center; transition: background .2s; }
+.btn-atc:hover, .btn-atc.added { background: var(–gold-light); }
+.btn-atc.added { background: #6b8c58; color: #fff; }
+.pc-body { padding: 18px 16px 22px; }
+.pc-brand { font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(–gold-dark); margin-bottom: 6px; font-weight: 600; }
+.pc-name { font-family: ‘Cormorant Garamond’, serif; font-size: 17px; font-weight: 500; color: var(–stone-900); line-height: 1.35; margin-bottom: 10px; }
+.pc-colors { display: flex; gap: 5px; margin-bottom: 12px; }
+.pc-color { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.1); }
+.pc-footer { display: flex; align-items: center; justify-content: space-between; }
+.pc-price-old { font-size: 11px; color: var(–stone-400); text-decoration: line-through; margin-bottom: 2px; }
+.pc-price { font-family: ‘Cormorant Garamond’, serif; font-size: 20px; font-weight: 600; color: var(–stone-900); }
+.pc-rating { display: flex; align-items: center; gap: 4px; }
+.stars-sm { color: var(–gold); font-size: 11px; letter-spacing: -1px; }
+.rc { font-size: 11px; color: var(–stone-400); }
+
+/* ─── EDITORIAL BANNER ─── */
+.editorial { display: grid; grid-template-columns: 1fr 1fr; min-height: 580px; overflow: hidden; }
+.ed-img { position: relative; overflow: hidden; }
+.ed-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 6s ease; }
+.editorial:hover .ed-img img { transform: scale(1.04); }
+.ed-content { background: var(–stone-900); display: flex; flex-direction: column; justify-content: center; padding: 72px 68px; position: relative; overflow: hidden; }
+.ed-content::before { content: ‘’; position: absolute; inset: 0; background-image: repeating-linear-gradient(135deg, rgba(200,169,110,0.03) 0px, rgba(200,169,110,0.03) 1px, transparent 1px, transparent 14px); }
+.ed-ey { font-size: 9px; letter-spacing: 4px; text-transform: uppercase; color: var(–gold); margin-bottom: 22px; position: relative; }
+.ed-title { font-family: ‘Cormorant Garamond’, serif; font-size: clamp(36px, 3.5vw, 58px); font-weight: 300; color: #fff; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 20px; position: relative; }
+.ed-title em { color: var(–gold-light); font-style: italic; }
+.ed-desc { font-size: 14px; color: var(–stone-400); line-height: 1.85; font-weight: 300; margin-bottom: 40px; max-width: 380px; position: relative; }
+.ed-price-row { display: flex; align-items: center; gap: 28px; position: relative; }
+.ed-price { font-family: ‘Cormorant Garamond’, serif; font-size: 44px; font-weight: 500; color: var(–gold-light); }
+.ed-price-lbl { font-size: 10px; color: var(–stone-500); letter-spacing: 1px; }
+
+/* ─── THREE-BANNER ─── */
+.three-ban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+.ban-card { position: relative; overflow: hidden; aspect-ratio: 4/5; cursor: pointer; }
+.ban-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+.ban-card:hover img { transform: scale(1.06); }
+.ban-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,14,6,0.75) 0%, rgba(20,14,6,0.1) 50%, transparent 100%); }
+.ban-body { position: absolute; bottom: 32px; left: 28px; right: 28px; }
+.ban-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(–gold-light); margin-bottom: 8px; }
+.ban-title { font-family: ‘Cormorant Garamond’, serif; font-size: 26px; font-weight: 500; color: #fff; margin-bottom: 16px; line-height: 1.2; }
+.ban-btn { display: inline-flex; align-items: center; gap: 8px; font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(–gold-light); border-bottom: 1px solid rgba(200,169,110,0.4); padding-bottom: 2px; transition: color .2s; }
+.ban-btn:hover { color: var(–gold-light); }
+
+/* ─── MAXHOSA SPOTLIGHT ─── */
+.mxh-section { background: var(–stone-900); position: relative; overflow: hidden; }
+.mxh-section::before { content: ‘’; position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, rgba(200,169,110,0.025) 0px, rgba(200,169,110,0.025) 1px, transparent 1px, transparent 16px); }
+.mxh-inner { max-width: 1440px; margin: 0 auto; padding: 88px 80px; position: relative; z-index: 2; }
+.mxh-head { text-align: center; margin-bottom: 60px; }
+.mxh-ey { font-size: 9px; letter-spacing: 4px; text-transform: uppercase; color: var(–gold); margin-bottom: 16px; }
+.mxh-title { font-family: ‘Cormorant Garamond’, serif; font-size: clamp(36px, 4vw, 62px); font-weight: 300; color: #fff; letter-spacing: -1px; margin-bottom: 16px; }
+.mxh-title em { color: var(–gold-light); font-style: italic; }
+.mxh-sub { font-size: 14px; color: var(–stone-400); font-weight: 300; max-width: 500px; margin: 0 auto; line-height: 1.8; }
+.mxh-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.mxh-card { background: var(–stone-800); overflow: hidden; position: relative; cursor: pointer; transition: transform .35s; }
+.mxh-card:hover { transform: scale(1.01); z-index: 2; }
+.mxh-img { aspect-ratio: 3/4; overflow: hidden; background: var(–stone-700); }
+.mxh-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+.mxh-card:hover .mxh-img img { transform: scale(1.07); }
+.mxh-body { padding: 20px 18px 24px; }
+.mxh-brand { font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(–gold); margin-bottom: 6px; }
+.mxh-name { font-family: ‘Cormorant Garamond’, serif; font-size: 17px; color: #fff; margin-bottom: 12px; line-height: 1.3; }
+.mxh-foot { display: flex; align-items: center; justify-content: space-between; }
+.mxh-price { font-family: ‘Cormorant Garamond’, serif; font-size: 20px; color: var(–gold-light); font-weight: 500; }
+.mxh-atc { background: transparent; border: 1px solid var(–gold); color: var(–gold); font-size: 8.5px; letter-spacing: 2px; text-transform: uppercase; padding: 8px 16px; transition: all .2s; }
+.mxh-atc:hover { background: var(–gold); color: var(–stone-950); }
+
+/* ─── BRAND STRIP ─── */
+.brand-strip { background: var(–stone-100); border-top: 1px solid var(–stone-200); border-bottom: 1px solid var(–stone-200); }
+.brand-strip-inner { max-width: 1440px; margin: 0 auto; padding: 36px 80px; }
+.brand-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(–stone-400); text-align: center; margin-bottom: 28px; }
+.brand-logos { display: flex; justify-content: center; align-items: center; gap: 56px; flex-wrap: wrap; }
+.brand-n { font-family: ‘Cormorant Garamond’, serif; font-size: 20px; font-weight: 600; color: var(–stone-300); letter-spacing: 2px; transition: color .25s; cursor: pointer; }
+.brand-n:hover { color: var(–gold); }
+
+/* ─── WHY ─── */
+.why-section { background: var(–stone-800); }
+.why-inner { max-width: 1440px; margin: 0 auto; padding: 72px 80px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.why-card { padding: 48px 36px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); }
+.why-card:last-child { border-right: none; }
+.why-icon { font-size: 28px; margin-bottom: 16px; display: block; }
+.why-title { font-family: ‘Cormorant Garamond’, serif; font-size: 20px; color: var(–gold-light); margin-bottom: 12px; }
+.why-text { font-size: 13px; color: var(–stone-400); line-height: 1.8; font-weight: 300; }
+
+/* ─── NL ─── */
+.nl-section { background: var(–cream); border-top: 1px solid var(–stone-200); }
+.nl-inner { max-width: 1440px; margin: 0 auto; padding: 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.nl-left .section-title { margin-bottom: 16px; }
+.nl-desc { font-size: 14px; color: var(–stone-500); line-height: 1.85; font-weight: 300; max-width: 360px; }
+.nl-form { display: flex; gap: 0; }
+.nl-input { flex: 1; padding: 16px 24px; background: var(–stone-100); border: 1px solid var(–stone-200); border-right: none; font-family: ‘Jost’, sans-serif; font-size: 13px; letter-spacing: 1px; color: var(–stone-800); outline: none; transition: border-color .25s; }
+.nl-input:focus { border-color: var(–gold); }
+.nl-input::placeholder { color: var(–stone-400); }
+.nl-btn { background: var(–stone-900); color: var(–gold-light); padding: 16px 32px; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; transition: background .2s; white-space: nowrap; }
+.nl-btn:hover { background: var(–stone-950); }
+
+/* ─── FOOTER ─── */
+footer { background: var(–stone-950); color: var(–stone-500); }
+.footer-top { max-width: 1440px; margin: 0 auto; padding: 72px 80px 56px; display: grid; grid-template-columns: 2.5fr 1fr 1fr 1fr; gap: 60px; }
+.f-logo { font-family: ‘Cormorant Garamond’, serif; font-size: 24px; font-weight: 600; color: var(–cream); letter-spacing: 5px; text-transform: uppercase; margin-bottom: 6px; }
+.f-sub { font-size: 9px; letter-spacing: 3px; color: var(–gold); text-transform: uppercase; margin-bottom: 18px; }
+.f-desc { font-size: 13px; line-height: 1.85; font-weight: 300; max-width: 280px; margin-bottom: 28px; }
+.f-socials { display: flex; gap: 10px; }
+.soc { width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; font-size: 13px; transition: all .25s; color: var(–stone-400); cursor: pointer; }
+.soc:hover { border-color: var(–gold); color: var(–gold); }
+.f-col-title { font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(–stone-300); margin-bottom: 22px; font-weight: 600; }
+.f-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.f-links a { font-size: 13px; font-weight: 300; transition: color .2s; }
+.f-links a:hover { color: var(–gold-light); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.05); max-width: 1440px; margin: 0 auto; padding: 22px 80px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: 0.5px; }
+.pays { display: flex; gap: 8px; }
+.pay { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); color: var(–stone-400); font-size: 10px; font-weight: 600; padding: 4px 10px; letter-spacing: 0.5px; }
+
+/* ─── DIVIDER ─── */
+.divider { max-width: 1440px; margin: 0 auto; padding: 0 80px; }
+.divider-line { border: none; border-top: 1px solid var(–stone-200); }
+
+/* ─── REVEAL ─── */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ─── SIZE CHIPS ─── */
+.pc-sizes { display: flex; gap: 4px; margin-bottom: 10px; flex-wrap: wrap; }
+.sz { font-size: 9.5px; letter-spacing: 0.5px; padding: 3px 7px; border: 1px solid var(–stone-200); color: var(–stone-500); cursor: pointer; transition: all .15s; }
+.sz:hover { border-color: var(–stone-600); color: var(–stone-800); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1200px) {
+.grid-4 { grid-template-columns: repeat(3, 1fr); }
+.mxh-grid { grid-template-columns: repeat(3, 1fr); }
+.why-inner { grid-template-columns: repeat(2, 1fr); }
+.footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+@media (max-width: 900px) {
+.topbar, .navbar-inner, .section, .section-sm, .mxh-inner, .footer-top, .footer-bottom, .why-inner, .nl-inner, .brand-strip-inner, .cat-inner, .divider { padding-left: 24px; padding-right: 24px; }
+.hero { grid-template-columns: 1fr; min-height: auto; }
+.hero-left { padding: 72px 24px; min-height: 80vh; }
+.hero-right { height: 50vw; }
+.editorial { grid-template-columns: 1fr; }
+.three-ban { grid-template-columns: 1fr; }
+.grid-4, .grid-3 { grid-template-columns: repeat(2, 1fr); }
+.mxh-grid { grid-template-columns: repeat(2, 1fr); }
+.why-inner { grid-template-columns: 1fr; }
+.nl-inner { grid-template-columns: 1fr; gap: 36px; }
+.nav-links { display: none; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- ANNOUNCE -->
+
+<div class="announce">
+  Complimentary Express Delivery on Orders Over R3,500 <span>·</span> Authenticity Guaranteed <span>·</span> Exclusive SA Luxury Boutique
+</div>
+
+<!-- TOPBAR -->
+
+<div class="topbar">
+  <span>📍 Available Nationwide · Johannesburg · Cape Town · Durban</span>
+  <div class="topbar-right">
+    <a href="#">Help & Contact</a>
+    <a href="#">Returns</a>
+    <a href="#">Track Order</a>
+    <a href="#">Account</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <div class="nav-logo-wrap">
+      <div class="nav-logo">Rare Reserve</div>
+      <div class="nav-logo-sub">Curated Luxury · South Africa</div>
+    </div>
+    <div class="search-bar">
+      <span class="search-icon">⌕</span>
+      <input type="text" placeholder="Search designers, pieces...">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#women" class="active">Women</a></li>
+      <li><a href="#men">Men</a></li>
+      <li><a href="#maxhosa">MaXhosa</a></li>
+      <li><a href="#newseason">New Season</a></li>
+      <li><a href="#sale">Sale</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon" title="Wishlist">♡</button>
+      <button class="nav-icon" id="cartBtn" title="Cart">
+        ⊕<span class="nav-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- CAT NAV -->
+
+<div class="cat-nav">
+  <div class="cat-inner">
+    <button class="cat-btn active">All</button>
+    <button class="cat-btn">Dresses</button>
+    <button class="cat-btn">Knitwear</button>
+    <button class="cat-btn">Outerwear</button>
+    <button class="cat-btn">Handbags</button>
+    <button class="cat-btn">Shoes</button>
+    <button class="cat-btn">Tailoring</button>
+    <button class="cat-btn">Activewear</button>
+    <button class="cat-btn">Jewellery</button>
+    <button class="cat-btn">Scarves</button>
+    <button class="cat-btn">Sunglasses</button>
+  </div>
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-texture"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">New Season 2024</div>
+      <h1 class="hero-title">Dressed for<br>the <em>Rare</em><br>Occasion.</h1>
+      <p class="hero-desc">South Africa's most coveted luxury fashion destination. The finest global houses alongside celebrated African designers — all at prices that move.</p>
+      <div class="hero-btns">
+        <a href="#women" class="btn-primary">Shop Women →</a>
+        <a href="#men" class="btn-outline">Shop Men</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&q=85" alt="Luxury Fashion"
+      onerror="this.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=85'">
+    <div class="hero-right-overlay"></div>
+    <div class="hero-tag">
+      <div class="ht-label">Featured Piece</div>
+      <div class="ht-name">Saint Laurent Wool Blazer</div>
+      <div class="ht-price">R18,500</div>
+    </div>
+  </div>
+</section>
+
+<!-- WOMEN'S NEW SEASON -->
+
+<div id="women">
+<div class="section reveal">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">New Season · Women</div>
+      <h2 class="sec-title">Pieces She'll <em>Reach For</em></h2>
+    </div>
+    <a href="#" class="view-all">View All Women's →</a>
+  </div>
+  <div class="grid-4">
+
+```
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-hot">Best Seller</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80" alt="Toteme Wrap Coat">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Toteme</div>
+    <div class="pc-name">Double-Faced Wool Wrap Coat</div>
+    <div class="pc-sizes"><span class="sz">XS</span><span class="sz">S</span><span class="sz">M</span><span class="sz">L</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R14,200</div><div class="pc-price">R11,900</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(94)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-new">New In</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Bottega Veneta Dress">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Bottega Veneta</div>
+    <div class="pc-name">Stretch Viscose Midi Dress</div>
+    <div class="pc-sizes"><span class="sz">XS</span><span class="sz">S</span><span class="sz">M</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R28,400</div><div class="pc-price">R24,999</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(61)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-sale">Save 30%</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?w=600&q=80" alt="Celine Blazer">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Celine</div>
+    <div class="pc-name">Single-Button Crepe Blazer</div>
+    <div class="pc-sizes"><span class="sz">S</span><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R31,000</div><div class="pc-price">R21,699</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★☆</span><span class="rc">(48)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-ex">Exclusive</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&q=80" alt="Jacquemus Linen">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Jacquemus</div>
+    <div class="pc-name">La Robe Sable Linen Dress</div>
+    <div class="pc-sizes"><span class="sz">XS</span><span class="sz">S</span><span class="sz">M</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R12,800</div><div class="pc-price">R10,499</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(132)</span></div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+</div>
+
+<!-- THREE EDITORIAL BANNERS -->
+
+<div class="section-sm reveal">
+  <div class="three-ban">
+    <div class="ban-card">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80" alt="Knitwear">
+      <div class="ban-overlay"></div>
+      <div class="ban-body">
+        <div class="ban-label">New Arrivals</div>
+        <div class="ban-title">Knitwear & Cashmere</div>
+        <span class="ban-btn">Explore →</span>
+      </div>
+    </div>
+    <div class="ban-card">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80" alt="Handbags">
+      <div class="ban-overlay"></div>
+      <div class="ban-body">
+        <div class="ban-label">Investment Pieces</div>
+        <div class="ban-title">Iconic Handbags</div>
+        <span class="ban-btn">Shop Now →</span>
+      </div>
+    </div>
+    <div class="ban-card">
+      <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=700&q=80" alt="Shoes">
+      <div class="ban-overlay"></div>
+      <div class="ban-body">
+        <div class="ban-label">Statement Footwear</div>
+        <div class="ban-title">Shoes & Heels</div>
+        <span class="ban-btn">Discover →</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDITORIAL – PRADA EDITORIAL -->
+
+<div class="section-sm reveal">
+  <div class="editorial">
+    <div class="ed-img">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=900&q=85" alt="Prada">
+    </div>
+    <div class="ed-content">
+      <div class="ed-ey">Spotlight Drop</div>
+      <h2 class="ed-title">Prada Re-Edition<br><em>Saffiano Bag</em></h2>
+      <p class="ed-desc">The silhouette that redefined contemporary luxury. Structured Saffiano leather with adjustable crossbody strap. A piece built to outlast every trend — and every season.</p>
+      <div class="ed-price-row">
+        <div>
+          <div class="ed-price-lbl">From</div>
+          <div class="ed-price">R18,200</div>
+        </div>
+        <a href="#" class="btn-primary">Shop Prada →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MEN -->
+
+<div id="men" style="background: var(--stone-100); padding: 2px 0;">
+<div class="section reveal">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">New Season · Men</div>
+      <h2 class="sec-title">The Modern <em>Gentleman</em></h2>
+    </div>
+    <a href="#" class="view-all">View All Men's →</a>
+  </div>
+  <div class="grid-4">
+
+```
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-hot">Fast Moving</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&q=80" alt="Loro Piana Cashmere">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Loro Piana</div>
+    <div class="pc-name">Baby Cashmere Turtleneck</div>
+    <div class="pc-sizes"><span class="sz">S</span><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R18,500</div><div class="pc-price">R15,200</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(77)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-new">New In</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b4d51?w=600&q=80" alt="Tom Ford Suit">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Tom Ford</div>
+    <div class="pc-name">O'Connor Peak-Lapel Suit</div>
+    <div class="pc-sizes"><span class="sz">46</span><span class="sz">48</span><span class="sz">50</span><span class="sz">52</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R62,000</div><div class="pc-price">R52,499</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(39)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-sale">Save 25%</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Brunello Cucinelli">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Brunello Cucinelli</div>
+    <div class="pc-name">Cashmere Rollneck Sweater</div>
+    <div class="pc-sizes"><span class="sz">M</span><span class="sz">L</span><span class="sz">XL</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R22,400</div><div class="pc-price">R16,799</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(55)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-ex">Limited</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=600&q=80" alt="Bottega Veneta Bag">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Bottega Veneta</div>
+    <div class="pc-name">Intrecciato Leather Tote</div>
+    <div class="pc-sizes"><span class="sz">One Size</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R34,500</div><div class="pc-price">R28,200</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(42)</span></div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+</div>
+
+<!-- MAXHOSA AFRICA SPOTLIGHT -->
+
+<div id="maxhosa" class="mxh-section reveal">
+  <div class="mxh-inner">
+    <div class="mxh-head">
+      <div class="mxh-ey">African Excellence</div>
+      <h2 class="mxh-title">MaXhosa <em>Africa</em></h2>
+      <p class="mxh-sub">The globally celebrated South African knitwear house by Laduma Ngxokolo — rooted in Xhosa beadwork tradition, worn on runways from New York to Milan.</p>
+    </div>
+    <div class="mxh-grid">
+
+```
+  <div class="mxh-card">
+    <div class="mxh-img">
+      <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80" alt="MaXhosa Knitwear">
+    </div>
+    <div class="mxh-body">
+      <div class="mxh-brand">MaXhosa Africa</div>
+      <div class="mxh-name">Isigqi Mohair Knit Jacket</div>
+      <div class="mxh-foot">
+        <div class="mxh-price">R8,400</div>
+        <button class="mxh-atc" onclick="addToCart(this)">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mxh-card">
+    <div class="mxh-img">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="MaXhosa Dress">
+    </div>
+    <div class="mxh-body">
+      <div class="mxh-brand">MaXhosa Africa</div>
+      <div class="mxh-name">Amasumpa Knit Midi Dress</div>
+      <div class="mxh-foot">
+        <div class="mxh-price">R9,200</div>
+        <button class="mxh-atc" onclick="addToCart(this)">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mxh-card">
+    <div class="mxh-img">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&q=80" alt="MaXhosa Sweater">
+    </div>
+    <div class="mxh-body">
+      <div class="mxh-brand">MaXhosa Africa</div>
+      <div class="mxh-name">Beadwork-Inspired Polo Knit</div>
+      <div class="mxh-foot">
+        <div class="mxh-price">R6,900</div>
+        <button class="mxh-atc" onclick="addToCart(this)">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mxh-card">
+    <div class="mxh-img">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80" alt="MaXhosa Bag">
+    </div>
+    <div class="mxh-body">
+      <div class="mxh-brand">MaXhosa Africa</div>
+      <div class="mxh-name">Geometric Woven Crossbody</div>
+      <div class="mxh-foot">
+        <div class="mxh-price">R4,600</div>
+        <button class="mxh-atc" onclick="addToCart(this)">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+</div>
+
+<!-- HANDBAGS SECTION -->
+
+<div class="section reveal">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Investment Pieces</div>
+      <h2 class="sec-title">Iconic <em>Handbags</em></h2>
+    </div>
+    <a href="#" class="view-all">View All Bags →</a>
+  </div>
+  <div class="grid-3">
+
+```
+<div class="pc">
+  <div class="pc-img-wrap" style="aspect-ratio: 4/3;">
+    <span class="pc-badge b-hot">Most Wanted</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=80" alt="Chanel Flap">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Chanel</div>
+    <div class="pc-name">Classic Double Flap — Caviar Leather</div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R89,000</div><div class="pc-price">R78,500</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(201)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap" style="aspect-ratio: 4/3;">
+    <span class="pc-badge b-new">Just Landed</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700&q=80" alt="Saint Laurent Bag">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Saint Laurent</div>
+    <div class="pc-name">Loulou Quilted Leather Bag</div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R28,400</div><div class="pc-price">R24,700</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(88)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap" style="aspect-ratio: 4/3;">
+    <span class="pc-badge b-sale">Save 20%</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=700&q=80" alt="Gucci Bag">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Gucci</div>
+    <div class="pc-name">Ophidia GG Mini Shoulder Bag</div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R21,200</div><div class="pc-price">R16,950</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★☆</span><span class="rc">(73)</span></div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- NEW SEASON EDITORIAL -->
+
+<div id="newseason" class="section-sm reveal">
+  <div class="editorial" style="grid-template-columns: 400px 1fr;">
+    <div class="ed-content" style="background: var(--stone-700);">
+      <div class="ed-ey">The Edit</div>
+      <h2 class="ed-title" style="font-size: clamp(28px,2.8vw,46px);">SS24 <em>Resort Collection</em></h2>
+      <p class="ed-desc">Light, fluid silhouettes. Earth tones. Elevated separates made for the South African summer — and beyond.</p>
+      <div class="ed-price-row">
+        <div><div class="ed-price-lbl">Prices from</div><div class="ed-price" style="font-size:34px;">R3,200</div></div>
+        <a href="#" class="btn-primary">Shop the Edit →</a>
+      </div>
+    </div>
+    <div class="ed-img">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=85" alt="Resort Collection">
+    </div>
+  </div>
+</div>
+
+<!-- SHOES SECTION -->
+
+<div id="sale" style="background: var(--stone-100); padding: 2px 0;">
+<div class="section reveal">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Footwear · On Sale</div>
+      <h2 class="sec-title">Shoes at <em>Rare Prices</em></h2>
+    </div>
+    <a href="#" class="view-all">View All Shoes →</a>
+  </div>
+  <div class="grid-4">
+
+```
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-sale">Save 35%</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80" alt="Manolo Blahnik">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Manolo Blahnik</div>
+    <div class="pc-name">Hangisi 105mm Satin Pump</div>
+    <div class="pc-sizes"><span class="sz">36</span><span class="sz">37</span><span class="sz">38</span><span class="sz">39</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R19,200</div><div class="pc-price">R12,490</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(156)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-hot">Top Seller</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80" alt="Golden Goose">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Golden Goose</div>
+    <div class="pc-name">Super-Star Leather Sneaker</div>
+    <div class="pc-sizes"><span class="sz">37</span><span class="sz">38</span><span class="sz">39</span><span class="sz">41</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R9,400</div><div class="pc-price">R7,799</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(224)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-new">New In</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80" alt="Valentino Boots">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Valentino Garavani</div>
+    <div class="pc-name">Tan-Go Platform Ankle Boot</div>
+    <div class="pc-sizes"><span class="sz">36</span><span class="sz">37</span><span class="sz">38</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R22,800</div><div class="pc-price">R18,400</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★☆</span><span class="rc">(67)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="pc">
+  <div class="pc-img-wrap">
+    <span class="pc-badge b-sale">Save 28%</span>
+    <button class="pc-wish" onclick="toggleWish(this)">♡</button>
+    <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?w=600&q=80" alt="Jimmy Choo">
+    <div class="pc-actions"><button class="btn-atc" onclick="addToCart(this)">Add to Bag</button></div>
+  </div>
+  <div class="pc-body">
+    <div class="pc-brand">Jimmy Choo</div>
+    <div class="pc-name">Azia 95 Suede Slingback</div>
+    <div class="pc-sizes"><span class="sz">36</span><span class="sz">37</span><span class="sz">39</span><span class="sz">40</span></div>
+    <div class="pc-footer">
+      <div><div class="pc-price-old">R13,500</div><div class="pc-price">R9,699</div></div>
+      <div class="pc-rating"><span class="stars-sm">★★★★★</span><span class="rc">(89)</span></div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+</div>
+
+<!-- BRAND STRIP -->
+
+<div class="brand-strip reveal">
+  <div class="brand-strip-inner">
+    <div class="brand-label">Designer Partners — Authenticated & Authorised</div>
+    <div class="brand-logos">
+      <span class="brand-n">MaXhosa</span>
+      <span class="brand-n">Chanel</span>
+      <span class="brand-n">Bottega Veneta</span>
+      <span class="brand-n">Saint Laurent</span>
+      <span class="brand-n">Prada</span>
+      <span class="brand-n">Jacquemus</span>
+      <span class="brand-n">Toteme</span>
+      <span class="brand-n">Loro Piana</span>
+      <span class="brand-n">Tom Ford</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHY -->
+
+<div class="why-section reveal">
+  <div class="why-inner">
+    <div class="why-card">
+      <span class="why-icon">◇</span>
+      <div class="why-title">100% Authenticated</div>
+      <p class="why-text">Every single piece verified by our expert authentication team. Certificates of authenticity provided on all luxury goods above R5,000.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">◈</span>
+      <div class="why-title">White-Glove Delivery</div>
+      <p class="why-text">Tissue-wrapped in our signature reserve box. Express delivery nationwide — Joburg, Cape Town and Durban within 24 hours.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">◉</span>
+      <div class="why-title">Rare Reserve Pricing</div>
+      <p class="why-text">Our buying power means we pass real savings on to you. Genuine designer pieces, priced to move faster than anywhere else in SA.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">◎</span>
+      <div class="why-title">Concierge Service</div>
+      <p class="why-text">Personal styling available by appointment. Our team helps you build a wardrobe — not just buy clothes. WhatsApp us anytime.</p>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+
+<div class="nl-section reveal">
+  <div class="nl-inner">
+    <div class="nl-left">
+      <div class="sec-eyebrow">The Reserve Edit</div>
+      <h2 class="sec-title">First to the <em>Finest</em></h2>
+      <p class="nl-desc">New arrivals, private sale access and editorial drops — sent exclusively to our inner circle before anyone else sees them.</p>
+    </div>
+    <div>
+      <div class="nl-form">
+        <input class="nl-input" type="email" id="nlInput" placeholder="Your email address">
+        <button class="nl-btn" id="nlBtn">Join →</button>
+      </div>
+      <p style="font-size:11px; color:var(--stone-400); margin-top:12px; letter-spacing:0.5px;">No noise. No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="f-logo">Rare Reserve</div>
+      <div class="f-sub">Curated Luxury · South Africa</div>
+      <p class="f-desc">South Africa's most intentional luxury fashion house. Genuine pieces from the world's greatest designers — alongside celebrated African talent. Delivered to your door.</p>
+      <div class="f-socials">
+        <span class="soc">𝕏</span>
+        <span class="soc">f</span>
+        <span class="soc">◎</span>
+        <span class="soc">▶</span>
+      </div>
+    </div>
+    <div>
+      <div class="f-col-title">Shop</div>
+      <ul class="f-links">
+        <li><a href="#">Women's Fashion</a></li>
+        <li><a href="#">Men's Fashion</a></li>
+        <li><a href="#">Handbags</a></li>
+        <li><a href="#">Shoes</a></li>
+        <li><a href="#">MaXhosa Africa</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-col-title">Support</div>
+      <ul class="f-links">
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Returns Policy</a></li>
+        <li><a href="#">Authentication FAQ</a></li>
+        <li><a href="#">Sizing Guide</a></li>
+        <li><a href="#">WhatsApp Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-col-title">Company</div>
+      <ul class="f-links">
+        <li><a href="#">About Rare Reserve</a></li>
+        <li><a href="#">Our Promise</a></li>
+        <li><a href="#">Sell With Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Rare Reserve (Pty) Ltd · Reg. No. 2024/000001/07 · VAT No. 4000000001</span>
+    <div class="pays">
+      <span class="pay">Visa</span>
+      <span class="pay">Mastercard</span>
+      <span class="pay">PayFast</span>
+      <span class="pay">Ozow</span>
+      <span class="pay">PayJustNow</span>
+      <span class="pay">SnapScan</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // CART
+  let cart = 0;
+  function addToCart(btn) {
+    cart++;
+    document.getElementById('cartCount').textContent = cart;
+    const orig = btn.textContent;
+    btn.textContent = '✓ Saved to Bag';
+    btn.classList.add('added');
+    setTimeout(() => { btn.textContent = orig; btn.classList.remove('added'); }, 2200);
+  }
+
+  // WISHLIST
+  function toggleWish(btn) {
+    const on = btn.textContent === '♥';
+    btn.textContent = on ? '♡' : '♥';
+    btn.style.color = on ? '' : '#8b6f47';
+  }
+
+  // CATEGORY TABS
+  document.querySelectorAll('.cat-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // REVEAL
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const sibs = [...e.target.parentElement.children].filter(c => c.classList.contains('reveal'));
+        const i = sibs.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('in'), Math.min(i * 100, 300));
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // ACTIVE NAV
+  const navSecs = ['women','men','maxhosa','newseason','sale'].map(id => ({ id, el: document.getElementById(id) }));
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY + 120;
+    let cur = '';
+    navSecs.forEach(s => { if (s.el && s.el.offsetTop <= y) cur = s.id; });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }, { passive: true });
+
+  // NEWSLETTER
+  document.getElementById('nlBtn').addEventListener('click', () => {
+    const v = document.getElementById('nlInput').value;
+    if (v.includes('@')) {
+      document.getElementById('nlBtn').textContent = '✓ Joined';
+      document.getElementById('nlInput').value = '';
+      document.getElementById('nlInput').placeholder = 'Welcome to the inner circle.';
+    }
+  });
+</script>
+
+</body>
+</html>
